@@ -1,0 +1,6 @@
+br\com\ifpe\AStar.class
+br\com\ifpe\Main.class
+br\com\ifpe\MetroGraph$Edge.class
+br\com\ifpe\MetroGraph$PathResult.class
+br\com\ifpe\MetroGraph.class
+br\com\ifpe\AStar$Node.class

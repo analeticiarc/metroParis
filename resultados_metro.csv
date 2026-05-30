@@ -1,0 +1,183 @@
+Origem;Destino;Caminho;Tempo Total (min);Mudancas de Linha;Linhas Utilizadas
+E1;E2;E1 -> E2;22.0;0;Azul
+E1;E3;E1 -> E2 -> E3;40.0;0;Azul -> Azul
+E1;E4;E1 -> E2 -> E3 -> E4;54.0;0;Azul -> Azul -> Azul
+E1;E5;E1 -> E2 -> E3 -> E4 -> E5;82.0;0;Azul -> Azul -> Azul -> Azul
+E1;E6;E1 -> E2 -> E3 -> E4 -> E5 -> E6;88.0;0;Azul -> Azul -> Azul -> Azul -> Azul
+E1;E7;E1 -> E2 -> E3 -> E4 -> E5 -> E7;86.0;0;Azul -> Azul -> Azul -> Azul -> Azul
+E1;E8;E1 -> E2 -> E9 -> E8;69.0;1;Azul -> Amarela -> Amarela
+E1;E9;E1 -> E2 -> E9;49.0;1;Azul -> Amarela
+E1;E10;E1 -> E2 -> E10;35.0;1;Azul -> Amarela
+E1;E11;E1 -> E2 -> E9 -> E11;82.0;2;Azul -> Amarela -> Vermelha
+E1;E12;E1 -> E2 -> E9 -> E8 -> E12;88.0;2;Azul -> Amarela -> Amarela -> Verde
+E1;E13;E1 -> E2 -> E3 -> E13;83.0;1;Azul -> Azul -> Vermelha
+E1;E14;E1 -> E2 -> E3 -> E4 -> E13 -> E14;93.0;1;Azul -> Azul -> Azul -> Verde -> Verde
+E2;E1;E2 -> E1;22.0;0;Azul
+E2;E3;E2 -> E3;18.0;0;Azul
+E2;E4;E2 -> E3 -> E4;32.0;0;Azul -> Azul
+E2;E5;E2 -> E3 -> E4 -> E5;60.0;0;Azul -> Azul -> Azul
+E2;E6;E2 -> E3 -> E4 -> E5 -> E6;66.0;0;Azul -> Azul -> Azul -> Azul
+E2;E7;E2 -> E3 -> E4 -> E5 -> E7;64.0;0;Azul -> Azul -> Azul -> Azul
+E2;E8;E2 -> E9 -> E8;42.0;0;Amarela -> Amarela
+E2;E9;E2 -> E9;22.0;0;Amarela
+E2;E10;E2 -> E10;8.0;0;Amarela
+E2;E11;E2 -> E9 -> E11;55.0;1;Amarela -> Vermelha
+E2;E12;E2 -> E9 -> E8 -> E12;61.0;1;Amarela -> Amarela -> Verde
+E2;E13;E2 -> E3 -> E4 -> E13;61.0;1;Azul -> Azul -> Verde
+E2;E14;E2 -> E3 -> E4 -> E13 -> E14;71.0;1;Azul -> Azul -> Verde -> Verde
+E3;E1;E3 -> E2 -> E1;40.0;0;Azul -> Azul
+E3;E2;E3 -> E2;18.0;0;Azul
+E3;E4;E3 -> E4;14.0;0;Azul
+E3;E5;E3 -> E4 -> E5;42.0;0;Azul -> Azul
+E3;E6;E3 -> E4 -> E5 -> E6;48.0;0;Azul -> Azul -> Azul
+E3;E7;E3 -> E4 -> E5 -> E7;46.0;0;Azul -> Azul -> Azul
+E3;E8;E3 -> E9 -> E8;45.0;1;Vermelha -> Amarela
+E3;E9;E3 -> E9;20.0;0;Vermelha
+E3;E10;E3 -> E2 -> E10;31.0;1;Azul -> Amarela
+E3;E11;E3 -> E9 -> E11;48.0;0;Vermelha -> Vermelha
+E3;E12;E3 -> E9 -> E8 -> E12;64.0;2;Vermelha -> Amarela -> Verde
+E3;E13;E3 -> E13;38.0;0;Vermelha
+E3;E14;E3 -> E13 -> E14;53.0;1;Vermelha -> Verde
+E4;E1;E4 -> E3 -> E2 -> E1;54.0;0;Azul -> Azul -> Azul
+E4;E2;E4 -> E3 -> E2;32.0;0;Azul -> Azul
+E4;E3;E4 -> E3;14.0;0;Azul
+E4;E5;E4 -> E5;28.0;0;Azul
+E4;E6;E4 -> E5 -> E6;34.0;0;Azul -> Azul
+E4;E7;E4 -> E5 -> E7;32.0;0;Azul -> Azul
+E4;E8;E4 -> E8;32.0;0;Amarela
+E4;E9;E4 -> E3 -> E9;39.0;1;Azul -> Vermelha
+E4;E10;E4 -> E3 -> E2 -> E10;45.0;1;Azul -> Azul -> Amarela
+E4;E11;E4 -> E3 -> E9 -> E11;67.0;1;Azul -> Vermelha -> Vermelha
+E4;E12;E4 -> E8 -> E12;46.0;0;Verde -> Verde
+E4;E13;E4 -> E13;24.0;0;Verde
+E4;E14;E4 -> E13 -> E14;34.0;0;Verde -> Verde
+E5;E1;E5 -> E4 -> E3 -> E2 -> E1;82.0;0;Azul -> Azul -> Azul -> Azul
+E5;E2;E5 -> E4 -> E3 -> E2;60.0;0;Azul -> Azul -> Azul
+E5;E3;E5 -> E4 -> E3;42.0;0;Azul -> Azul
+E5;E4;E5 -> E4;28.0;0;Azul
+E5;E6;E5 -> E6;6.0;0;Azul
+E5;E7;E5 -> E7;4.0;0;Azul
+E5;E8;E5 -> E4 -> E8;60.0;0;Amarela -> Amarela
+E5;E9;E5 -> E4 -> E3 -> E9;67.0;1;Azul -> Azul -> Vermelha
+E5;E10;E5 -> E4 -> E3 -> E2 -> E10;73.0;1;Azul -> Azul -> Azul -> Amarela
+E5;E11;E5 -> E4 -> E3 -> E9 -> E11;95.0;1;Azul -> Azul -> Vermelha -> Vermelha
+E5;E12;E5 -> E4 -> E8 -> E12;79.0;1;Amarela -> Amarela -> Verde
+E5;E13;E5 -> E4 -> E13;57.0;1;Amarela -> Verde
+E5;E14;E5 -> E4 -> E13 -> E14;67.0;1;Amarela -> Verde -> Verde
+E6;E1;E6 -> E5 -> E4 -> E3 -> E2 -> E1;88.0;0;Azul -> Azul -> Azul -> Azul -> Azul
+E6;E2;E6 -> E5 -> E4 -> E3 -> E2;66.0;0;Azul -> Azul -> Azul -> Azul
+E6;E3;E6 -> E5 -> E4 -> E3;48.0;0;Azul -> Azul -> Azul
+E6;E4;E6 -> E5 -> E4;34.0;0;Azul -> Azul
+E6;E5;E6 -> E5;6.0;0;Azul
+E6;E7;E6 -> E5 -> E7;10.0;0;Azul -> Azul
+E6;E8;E6 -> E5 -> E4 -> E8;71.0;1;Azul -> Azul -> Amarela
+E6;E9;E6 -> E5 -> E4 -> E3 -> E9;73.0;1;Azul -> Azul -> Azul -> Vermelha
+E6;E10;E6 -> E5 -> E4 -> E3 -> E2 -> E10;79.0;1;Azul -> Azul -> Azul -> Azul -> Amarela
+E6;E11;E6 -> E5 -> E4 -> E3 -> E9 -> E11;101.0;1;Azul -> Azul -> Azul -> Vermelha -> Vermelha
+E6;E12;E6 -> E5 -> E4 -> E8 -> E12;85.0;1;Azul -> Azul -> Verde -> Verde
+E6;E13;E6 -> E5 -> E4 -> E13;63.0;1;Azul -> Azul -> Verde
+E6;E14;E6 -> E5 -> E4 -> E13 -> E14;73.0;1;Azul -> Azul -> Verde -> Verde
+E7;E1;E7 -> E5 -> E4 -> E3 -> E2 -> E1;86.0;0;Azul -> Azul -> Azul -> Azul -> Azul
+E7;E2;E7 -> E5 -> E4 -> E3 -> E2;64.0;0;Azul -> Azul -> Azul -> Azul
+E7;E3;E7 -> E5 -> E4 -> E3;46.0;0;Azul -> Azul -> Azul
+E7;E4;E7 -> E5 -> E4;32.0;0;Azul -> Azul
+E7;E5;E7 -> E5;4.0;0;Azul
+E7;E6;E7 -> E5 -> E6;10.0;0;Azul -> Azul
+E7;E8;E7 -> E5 -> E4 -> E8;69.0;1;Azul -> Azul -> Amarela
+E7;E9;E7 -> E5 -> E4 -> E3 -> E9;71.0;1;Azul -> Azul -> Azul -> Vermelha
+E7;E10;E7 -> E5 -> E4 -> E3 -> E2 -> E10;77.0;1;Azul -> Azul -> Azul -> Azul -> Amarela
+E7;E11;E7 -> E5 -> E4 -> E3 -> E9 -> E11;99.0;1;Azul -> Azul -> Azul -> Vermelha -> Vermelha
+E7;E12;E7 -> E5 -> E4 -> E8 -> E12;83.0;1;Azul -> Azul -> Verde -> Verde
+E7;E13;E7 -> E5 -> E4 -> E13;61.0;1;Azul -> Azul -> Verde
+E7;E14;E7 -> E5 -> E4 -> E13 -> E14;71.0;1;Azul -> Azul -> Verde -> Verde
+E8;E1;E8 -> E9 -> E2 -> E1;69.0;1;Amarela -> Amarela -> Azul
+E8;E2;E8 -> E9 -> E2;42.0;0;Amarela -> Amarela
+E8;E3;E8 -> E9 -> E3;45.0;1;Amarela -> Vermelha
+E8;E4;E8 -> E4;32.0;0;Amarela
+E8;E5;E8 -> E4 -> E5;60.0;0;Amarela -> Amarela
+E8;E6;E8 -> E4 -> E5 -> E6;71.0;1;Amarela -> Amarela -> Azul
+E8;E7;E8 -> E4 -> E5 -> E7;69.0;1;Amarela -> Amarela -> Azul
+E8;E9;E8 -> E9;20.0;0;Amarela
+E8;E10;E8 -> E9 -> E2 -> E10;50.0;0;Amarela -> Amarela -> Amarela
+E8;E11;E8 -> E9 -> E11;53.0;1;Amarela -> Vermelha
+E8;E12;E8 -> E12;14.0;0;Verde
+E8;E13;E8 -> E4 -> E13;56.0;0;Verde -> Verde
+E8;E14;E8 -> E4 -> E13 -> E14;66.0;0;Verde -> Verde -> Verde
+E9;E1;E9 -> E2 -> E1;49.0;1;Amarela -> Azul
+E9;E2;E9 -> E2;22.0;0;Amarela
+E9;E3;E9 -> E3;20.0;0;Vermelha
+E9;E4;E9 -> E3 -> E4;39.0;1;Vermelha -> Azul
+E9;E5;E9 -> E3 -> E4 -> E5;67.0;1;Vermelha -> Azul -> Azul
+E9;E6;E9 -> E3 -> E4 -> E5 -> E6;73.0;1;Vermelha -> Azul -> Azul -> Azul
+E9;E7;E9 -> E3 -> E4 -> E5 -> E7;71.0;1;Vermelha -> Azul -> Azul -> Azul
+E9;E8;E9 -> E8;20.0;0;Amarela
+E9;E10;E9 -> E2 -> E10;30.0;0;Amarela -> Amarela
+E9;E11;E9 -> E11;28.0;0;Vermelha
+E9;E12;E9 -> E8 -> E12;39.0;1;Amarela -> Verde
+E9;E13;E9 -> E3 -> E13;58.0;0;Vermelha -> Vermelha
+E9;E14;E9 -> E3 -> E13 -> E14;73.0;1;Vermelha -> Vermelha -> Verde
+E10;E1;E10 -> E2 -> E1;35.0;1;Amarela -> Azul
+E10;E2;E10 -> E2;8.0;0;Amarela
+E10;E3;E10 -> E2 -> E3;31.0;1;Amarela -> Azul
+E10;E4;E10 -> E2 -> E3 -> E4;45.0;1;Amarela -> Azul -> Azul
+E10;E5;E10 -> E2 -> E3 -> E4 -> E5;73.0;1;Amarela -> Azul -> Azul -> Azul
+E10;E6;E10 -> E2 -> E3 -> E4 -> E5 -> E6;79.0;1;Amarela -> Azul -> Azul -> Azul -> Azul
+E10;E7;E10 -> E2 -> E3 -> E4 -> E5 -> E7;77.0;1;Amarela -> Azul -> Azul -> Azul -> Azul
+E10;E8;E10 -> E2 -> E9 -> E8;50.0;0;Amarela -> Amarela -> Amarela
+E10;E9;E10 -> E2 -> E9;30.0;0;Amarela -> Amarela
+E10;E11;E10 -> E2 -> E9 -> E11;63.0;1;Amarela -> Amarela -> Vermelha
+E10;E12;E10 -> E2 -> E9 -> E8 -> E12;69.0;1;Amarela -> Amarela -> Amarela -> Verde
+E10;E13;E10 -> E2 -> E3 -> E13;74.0;2;Amarela -> Azul -> Vermelha
+E10;E14;E10 -> E2 -> E3 -> E4 -> E13 -> E14;84.0;2;Amarela -> Azul -> Azul -> Verde -> Verde
+E11;E1;E11 -> E9 -> E2 -> E1;82.0;2;Vermelha -> Amarela -> Azul
+E11;E2;E11 -> E9 -> E2;55.0;1;Vermelha -> Amarela
+E11;E3;E11 -> E9 -> E3;48.0;0;Vermelha -> Vermelha
+E11;E4;E11 -> E9 -> E3 -> E4;67.0;1;Vermelha -> Vermelha -> Azul
+E11;E5;E11 -> E9 -> E3 -> E4 -> E5;95.0;1;Vermelha -> Vermelha -> Azul -> Azul
+E11;E6;E11 -> E9 -> E3 -> E4 -> E5 -> E6;101.0;1;Vermelha -> Vermelha -> Azul -> Azul -> Azul
+E11;E7;E11 -> E9 -> E3 -> E4 -> E5 -> E7;99.0;1;Vermelha -> Vermelha -> Azul -> Azul -> Azul
+E11;E8;E11 -> E9 -> E8;53.0;1;Vermelha -> Amarela
+E11;E9;E11 -> E9;28.0;0;Vermelha
+E11;E10;E11 -> E9 -> E2 -> E10;63.0;1;Vermelha -> Amarela -> Amarela
+E11;E12;E11 -> E9 -> E8 -> E12;72.0;2;Vermelha -> Amarela -> Verde
+E11;E13;E11 -> E9 -> E3 -> E13;86.0;0;Vermelha -> Vermelha -> Vermelha
+E11;E14;E11 -> E9 -> E3 -> E13 -> E14;101.0;1;Vermelha -> Vermelha -> Vermelha -> Verde
+E12;E1;E12 -> E8 -> E9 -> E2 -> E1;88.0;2;Verde -> Amarela -> Amarela -> Azul
+E12;E2;E12 -> E8 -> E9 -> E2;61.0;1;Verde -> Amarela -> Amarela
+E12;E3;E12 -> E8 -> E9 -> E3;64.0;2;Verde -> Amarela -> Vermelha
+E12;E4;E12 -> E8 -> E4;46.0;0;Verde -> Verde
+E12;E5;E12 -> E8 -> E4 -> E5;79.0;1;Verde -> Verde -> Amarela
+E12;E6;E12 -> E8 -> E4 -> E5 -> E6;85.0;1;Verde -> Verde -> Azul -> Azul
+E12;E7;E12 -> E8 -> E4 -> E5 -> E7;83.0;1;Verde -> Verde -> Azul -> Azul
+E12;E8;E12 -> E8;14.0;0;Verde
+E12;E9;E12 -> E8 -> E9;39.0;1;Verde -> Amarela
+E12;E10;E12 -> E8 -> E9 -> E2 -> E10;69.0;1;Verde -> Amarela -> Amarela -> Amarela
+E12;E11;E12 -> E8 -> E9 -> E11;72.0;2;Verde -> Amarela -> Vermelha
+E12;E13;E12 -> E8 -> E4 -> E13;70.0;0;Verde -> Verde -> Verde
+E12;E14;E12 -> E8 -> E4 -> E13 -> E14;80.0;0;Verde -> Verde -> Verde -> Verde
+E13;E1;E13 -> E3 -> E2 -> E1;83.0;1;Vermelha -> Azul -> Azul
+E13;E2;E13 -> E3 -> E2;61.0;1;Vermelha -> Azul
+E13;E3;E13 -> E3;38.0;0;Vermelha
+E13;E4;E13 -> E4;24.0;0;Verde
+E13;E5;E13 -> E4 -> E5;57.0;1;Verde -> Azul
+E13;E6;E13 -> E4 -> E5 -> E6;63.0;1;Verde -> Azul -> Azul
+E13;E7;E13 -> E4 -> E5 -> E7;61.0;1;Verde -> Azul -> Azul
+E13;E8;E13 -> E4 -> E8;56.0;0;Verde -> Verde
+E13;E9;E13 -> E3 -> E9;58.0;0;Vermelha -> Vermelha
+E13;E10;E13 -> E3 -> E2 -> E10;74.0;2;Vermelha -> Azul -> Amarela
+E13;E11;E13 -> E3 -> E9 -> E11;86.0;0;Vermelha -> Vermelha -> Vermelha
+E13;E12;E13 -> E4 -> E8 -> E12;70.0;0;Verde -> Verde -> Verde
+E13;E14;E13 -> E14;10.0;0;Verde
+E14;E1;E14 -> E13 -> E4 -> E3 -> E2 -> E1;93.0;1;Verde -> Verde -> Azul -> Azul -> Azul
+E14;E2;E14 -> E13 -> E4 -> E3 -> E2;71.0;1;Verde -> Verde -> Azul -> Azul
+E14;E3;E14 -> E13 -> E3;53.0;1;Verde -> Vermelha
+E14;E4;E14 -> E13 -> E4;34.0;0;Verde -> Verde
+E14;E5;E14 -> E13 -> E4 -> E5;67.0;1;Verde -> Verde -> Azul
+E14;E6;E14 -> E13 -> E4 -> E5 -> E6;73.0;1;Verde -> Verde -> Azul -> Azul
+E14;E7;E14 -> E13 -> E4 -> E5 -> E7;71.0;1;Verde -> Verde -> Azul -> Azul
+E14;E8;E14 -> E13 -> E4 -> E8;66.0;0;Verde -> Verde -> Verde
+E14;E9;E14 -> E13 -> E3 -> E9;73.0;1;Verde -> Vermelha -> Vermelha
+E14;E10;E14 -> E13 -> E4 -> E3 -> E2 -> E10;84.0;2;Verde -> Verde -> Azul -> Azul -> Amarela
+E14;E11;E14 -> E13 -> E3 -> E9 -> E11;101.0;1;Verde -> Vermelha -> Vermelha -> Vermelha
+E14;E12;E14 -> E13 -> E4 -> E8 -> E12;80.0;0;Verde -> Verde -> Verde -> Verde
+E14;E13;E14 -> E13;10.0;0;Verde
